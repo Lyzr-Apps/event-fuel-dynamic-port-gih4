@@ -1,0 +1,20 @@
+{
+  "agent_name": "Event Inquiry Agent",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "schema": {
+    "answer": "string",
+    "events_mentioned": [
+      {
+        "event_name": "string",
+        "date": "string",
+        "city": "string",
+        "event_type": "string",
+        "relevance": "string"
+      }
+    ],
+    "recommendations": ["string"],
+    "follow_up_questions": ["string"]
+  }
+}

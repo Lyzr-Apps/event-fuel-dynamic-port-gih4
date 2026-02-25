@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input / Scheduled Trigger",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "event_scraper_agent",
+      "type": "Agent",
+      "label": "Event Scraper Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699f62c94b34ff0a9387f8a2",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "schedule_id": "699f62d5399dfadeac39a107"
+    },
+    {
+      "id": "station_alert_agent",
+      "type": "Agent",
+      "label": "Station Alert Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699f62c99f74fd1112e2b517",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "schedule_id": "699f62d5399dfadeac39a10a"
+    },
+    {
+      "id": "event_inquiry_agent",
+      "type": "Agent",
+      "label": "Event Inquiry Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699f62cafb2644accb2d6786",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "event_scraper_agent" },
+    { "source": "event_scraper_agent", "target": "station_alert_agent" },
+    { "source": "input_node", "target": "event_inquiry_agent" },
+    { "source": "station_alert_agent", "target": "output_node" },
+    { "source": "event_inquiry_agent", "target": "output_node" }
+  ]
+}

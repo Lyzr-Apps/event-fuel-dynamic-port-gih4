@@ -1,0 +1,27 @@
+{
+  "agent_name": "Event Scraper Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "events": [
+      {
+        "event_name": "string",
+        "date": "string",
+        "time": "string",
+        "city": "string",
+        "venue": "string",
+        "latitude": "number",
+        "longitude": "number",
+        "event_type": "string",
+        "estimated_capacity": "number",
+        "description": "string",
+        "source": "string"
+      }
+    ],
+    "scrape_date": "string",
+    "total_events_found": "number",
+    "cities_covered": ["string"],
+    "summary": "string"
+  }
+}

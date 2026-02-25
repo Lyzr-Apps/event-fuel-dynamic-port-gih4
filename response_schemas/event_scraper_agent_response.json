@@ -1,0 +1,54 @@
+{
+  "agent_name": "Event Scraper Agent",
+  "agent_id": "699f62c94b34ff0a9387f8a2",
+  "description": "Scrape et collecte automatiquement les donn\u00e9es d'\u00e9v\u00e9nements au Maroc (nom, date, lieu, coordonn\u00e9es GPS, type, capacit\u00e9 estim\u00e9e) depuis des sources web publiques. Structure les donn\u00e9es en format exploitable.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "events": [
+      {
+        "event_name": "string",
+        "date": "string",
+        "time": "string",
+        "city": "string",
+        "venue": "string",
+        "latitude": "number",
+        "longitude": "number",
+        "event_type": "string",
+        "estimated_capacity": "number",
+        "description": "string",
+        "source": "string"
+      }
+    ],
+    "scrape_date": "string",
+    "total_events_found": "number",
+    "cities_covered": [
+      "string"
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "events": [
+      {
+        "event_name": "sample string",
+        "date": "sample string",
+        "time": "sample string",
+        "city": "sample string",
+        "venue": "sample string",
+        "latitude": 0,
+        "longitude": 0,
+        "event_type": "sample string",
+        "estimated_capacity": 0,
+        "description": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "scrape_date": "sample string",
+    "total_events_found": 0,
+    "cities_covered": [
+      "sample string"
+    ],
+    "summary": "sample string"
+  }
+}

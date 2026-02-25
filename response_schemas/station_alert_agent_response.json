@@ -1,0 +1,74 @@
+{
+  "agent_name": "Station Alert Agent",
+  "agent_id": "699f62c99f74fd1112e2b517",
+  "description": "Compare les coordonn\u00e9es des \u00e9v\u00e9nements \u00e0 venir (J-3) avec les localisations des stations enregistr\u00e9es, identifie les stations dans un rayon de 5 km, et g\u00e9n\u00e8re des alertes structur\u00e9es avec d\u00e9tails de l'\u00e9v\u00e9nement et distance estim\u00e9e.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alerts": [
+      {
+        "alert_id": "string",
+        "event_name": "string",
+        "event_date": "string",
+        "event_type": "string",
+        "event_city": "string",
+        "event_venue": "string",
+        "event_latitude": "number",
+        "event_longitude": "number",
+        "estimated_capacity": "number",
+        "station_name": "string",
+        "station_brand": "string",
+        "station_city": "string",
+        "station_latitude": "number",
+        "station_longitude": "number",
+        "distance_km": "number",
+        "priority": "string",
+        "recommendations": [
+          "string"
+        ]
+      }
+    ],
+    "total_alerts": "number",
+    "critical_count": "number",
+    "high_count": "number",
+    "medium_count": "number",
+    "analysis_date": "string",
+    "events_analyzed": "number",
+    "stations_analyzed": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "alerts": [
+      {
+        "alert_id": "sample string",
+        "event_name": "sample string",
+        "event_date": "sample string",
+        "event_type": "sample string",
+        "event_city": "sample string",
+        "event_venue": "sample string",
+        "event_latitude": 0,
+        "event_longitude": 0,
+        "estimated_capacity": 0,
+        "station_name": "sample string",
+        "station_brand": "sample string",
+        "station_city": "sample string",
+        "station_latitude": 0,
+        "station_longitude": 0,
+        "distance_km": 0,
+        "priority": "sample string",
+        "recommendations": [
+          "sample string"
+        ]
+      }
+    ],
+    "total_alerts": 0,
+    "critical_count": 0,
+    "high_count": 0,
+    "medium_count": 0,
+    "analysis_date": "sample string",
+    "events_analyzed": 0,
+    "stations_analyzed": 0,
+    "summary": "sample string"
+  }
+}

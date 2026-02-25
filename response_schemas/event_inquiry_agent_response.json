@@ -1,0 +1,44 @@
+{
+  "agent_name": "Event Inquiry Agent",
+  "agent_id": "699f62cafb2644accb2d6786",
+  "description": "Agent conversationnel permettant aux gestionnaires de stations de poser des questions sur les \u00e9v\u00e9nements \u00e0 venir pr\u00e8s de leur station, consulter l'historique des alertes, et obtenir des recommandations de pr\u00e9paration.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "events_mentioned": [
+      {
+        "event_name": "string",
+        "date": "string",
+        "city": "string",
+        "event_type": "string",
+        "relevance": "string"
+      }
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "sample string",
+    "events_mentioned": [
+      {
+        "event_name": "sample string",
+        "date": "sample string",
+        "city": "sample string",
+        "event_type": "sample string",
+        "relevance": "sample string"
+      }
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ]
+  }
+}

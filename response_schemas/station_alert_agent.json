@@ -1,0 +1,37 @@
+{
+  "agent_name": "Station Alert Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "alerts": [
+      {
+        "alert_id": "string",
+        "event_name": "string",
+        "event_date": "string",
+        "event_type": "string",
+        "event_city": "string",
+        "event_venue": "string",
+        "event_latitude": "number",
+        "event_longitude": "number",
+        "estimated_capacity": "number",
+        "station_name": "string",
+        "station_brand": "string",
+        "station_city": "string",
+        "station_latitude": "number",
+        "station_longitude": "number",
+        "distance_km": "number",
+        "priority": "string",
+        "recommendations": ["string"]
+      }
+    ],
+    "total_alerts": "number",
+    "critical_count": "number",
+    "high_count": "number",
+    "medium_count": "number",
+    "analysis_date": "string",
+    "events_analyzed": "number",
+    "stations_analyzed": "number",
+    "summary": "string"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agents": {
+    "event_scraper_agent": {
+      "agent_id": "699f62c94b34ff0a9387f8a2",
+      "name": "Event Scraper Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "has_schedule": true,
+      "schedule_id": "699f62d5399dfadeac39a107"
+    },
+    "station_alert_agent": {
+      "agent_id": "699f62c99f74fd1112e2b517",
+      "name": "Station Alert Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_schedule": true,
+      "schedule_id": "699f62d5399dfadeac39a10a"
+    },
+    "event_inquiry_agent": {
+      "agent_id": "699f62cafb2644accb2d6786",
+      "name": "Event Inquiry Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_schedule": false
+    }
+  },
+  "schedules": {
+    "event_scraper_schedule": {
+      "schedule_id": "699f62d5399dfadeac39a107",
+      "agent_id": "699f62c94b34ff0a9387f8a2",
+      "cron": "0 6 * * *",
+      "timezone": "Africa/Casablanca",
+      "is_active": false
+    },
+    "station_alert_schedule": {
+      "schedule_id": "699f62d5399dfadeac39a10a",
+      "agent_id": "699f62c99f74fd1112e2b517",
+      "cron": "0 7 * * *",
+      "timezone": "Africa/Casablanca",
+      "is_active": false
+    }
+  }
+}
